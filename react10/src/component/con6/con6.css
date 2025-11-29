@@ -1,0 +1,131 @@
+.con6 {
+  max-width: 1500px;
+  margin: auto;
+  width: 100%;
+background: #3B181E;
+  padding: 40px 0 80px 0;
+  color: white;
+  text-align: center;
+}
+
+
+.con6-title {
+  font-size: 28px;
+  letter-spacing: 5px;
+  margin-bottom: 10px;
+}
+
+.con6-line {
+  width: 80px;
+  height: 2px;
+  background: white;
+  margin: 0 auto 40px auto;
+}
+
+
+.con6-grid {
+  width: 90%;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 35px;
+}
+
+.item {
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  font-family: serif;
+  text-transform: uppercase;
+  color: white;
+  letter-spacing: 3px;
+}
+
+.big {
+  height: 120px;
+}
+
+.wide {
+  grid-column: span 2;
+  height: 200px;
+}
+
+.normal {
+  height: 90px;
+  font-size: 20px;
+}
+
+
+.yellow {
+  background: #d5c259;
+}
+
+.floral {
+  background-image: url("../../assets/nika.png");
+  background-size: cover;
+}
+
+.pink {
+  background-image: url("../../assets/Group 60.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.sakura {
+  background-image: url("../../assets/sakura.png");
+  background-size: cover;
+}
+
+.roses {
+  background-image: url("../../assets/rose-374318_640 1.png");
+  background-size: cover;
+}
+
+.first {
+  background: #8d8aa6;
+}
+
+.flowers {
+  background-image: url("../../assets/cristina-pop-HEvkdZEUirQ-unsplash 1.png");
+  background-size: cover;
+}
+
+.logistic {
+  background: #3D3A3A;
+}
+
+.photo {
+  background: #111F29;
+}
+
+
+.sakura-text {
+  font-size: 32px;
+  font-family: serif;
+  width: 100%;
+  text-align: left;
+  padding-left: 40px;
+}
+
+.roses-text {
+  font-size: 42px;
+  font-family: serif;
+  text-align: left;
+  padding-left: 40px;
+  line-height: 1.1;
+}
+
+
+.gro {
+  margin-right: 15px;
+}
+
+.tru {
+  margin-right: 10px;
+}
+
+.gro2 {
+  margin-right: 10px;
+}

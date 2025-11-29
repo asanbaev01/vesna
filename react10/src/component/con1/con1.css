@@ -1,0 +1,114 @@
+.header {
+    max-width: 1500px;
+    margin: auto;
+    background-image: url(../../assets/gulb.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: 750px;
+}
+.sur5{
+    padding-left: 7px;
+}
+.vesna {
+    font-family: Forum;
+    font-weight: 400;
+    font-size: 20px;
+    color: #ffff;
+    line-height: 100%;
+    letter-spacing: 6%;
+    padding-top: 10px;
+
+}
+
+.uslu {
+    display: flex;
+    gap: 60px;
+
+}
+
+.uslu li {
+    font-family: Forum;
+    font-weight: 400;
+    font-size: 13px;
+    line-height: 100%;
+    color: #ffff;
+    list-style: none;
+    padding-top: 40px;
+}
+.nom2{
+ font-family: Forum;
+font-weight: 400;
+font-size: 20px;
+ color: #ffff;
+line-height: 100%;
+letter-spacing: 6%;
+padding-top: 40px;  
+}
+.sur{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding-top: 40px;
+}
+.section{
+    margin-top: 120px;
+}
+.sumo{
+width: 150px;
+height: 50px;
+background: none;
+border: 3px solid wheat;
+color: #ffff;
+margin-top: 60px;
+font-size: 10px;
+
+}
+.con{
+
+  display: flex;
+  justify-content: center; 
+}
+
+
+.flo{
+font-family: Forum;
+font-weight: 100;
+font-size: 80px;
+color: #ffff;
+text-align: center;
+text-transform: uppercase;
+}
+.smot{
+  writing-mode: vertical-rl;    
+  transform: rotate(360deg);     
+  font-family: 'Montserrat', sans-serif; 
+  font-size: 14px;
+  letter-spacing: 2px;           
+  text-transform: uppercase;     
+  color: #ffffff;               
+  opacity: 0.8;                 
+  cursor: pointer;
+  padding-right: 50px;
+}
+.section2{
+    display: flex;
+    justify-content: space-between;
+}
+.aad{
+    padding-left: 50px;
+}
+.todr{
+    margin-top: -50px;
+    display: flex;
+    justify-content: center;
+}
+.div2{
+
+  width: 100%;
+  height: 80px; 
+  background: linear-gradient(
+   #3B181E, 
+   #3B181E00 
+  );
+}
